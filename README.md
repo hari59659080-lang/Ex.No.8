@@ -1,6 +1,4 @@
 # Ex.No.8 – Reproducing an Image Using Prompts for Image Generation
-## Date:01-12-2026
-## Reg No: 212224240124
 
 ## Aim
 
